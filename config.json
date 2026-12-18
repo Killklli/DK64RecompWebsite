@@ -8,7 +8,8 @@
     "qol",
     "dependency",
     "texture-pack",
-    "language"
+    "language",
+    "model-replacement"
   ],
   "github_sources": [
     {
@@ -238,6 +239,12 @@
       "repo": "theballaam96/RecompActorExpansion",
       "nrm_file": "actor_expansion",
       "tags": ["dependency"]
+    },
+    {
+      "enabled": true,
+      "repo": "DorfDork/DK64Silikong-Graphics",
+      "nrm_file": "dk64_silikong_graphics",
+      "tags": ["model-replacement"]
     }
   ],
   "output_file": "mods.json"
